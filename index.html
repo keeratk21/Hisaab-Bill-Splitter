@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Hisaab: split bills with friends</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main>
+        <h1>Hisaab</h1>
+        <p>Add your friends, note who paid, and see who owes whom.</p>
+
+        <section>
+            <h2>Friends</h2>
+            <form id="personForm" class="row">
+                <input id="personName" placeholder="Friend's name" aria-label="Friend's name" maxlength="20" required>
+                <button>Add friend</button>
+            </form>
+            <ul id="people" class="chips"></ul>
+        </section>
+
+        <section>
+            <h2>Expenses</h2>
+            <form id="expenseForm">
+                <input id="desc" placeholder="What was it for?" aria-label="Description" maxlength="40" required>
+                <div class="row">
+                    <input id="amount" type="number" min="0.01" step="0.01" placeholder="Amount (₹)"
+                        aria-label="Amount in rupees" required>
+                    <select id="payer" aria-label="Who paid" required></select>
+                </div>
+                <fieldset>
+                    <legend>Split between</legend>
+                    <div id="sharers" class="chips"></div>
+                </fieldset>
+                <button>Add expense</button>
+                <p id="error" role="alert"></p>
+            </form>
+            <ul id="expenses"></ul>
+        </section>
+
+        <section class="settle">
+            <h2>Settle up</h2>
+            <ul id="payments" aria-live="polite"></ul>
+        </section>
+
+        <button id="reset" class="link">Clear everything</button>
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,232 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,800;1,500&family=Outfit:wght@400;500;700&display=swap');
+
+:root {
+    --beige: #eaddc4;
+    --card: #f6ecd8;
+    --field: #fbf4e6;
+    --ink: #2d1b4e;
+    --purple: #5a2d91;
+    --deep: #35165c;
+    --gold: #d9a441;
+    --edge: #cdb891;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    color: var(--ink);
+    font: 16px/1.5 Outfit, system-ui, sans-serif;
+    background: radial-gradient(circle at top, #f3e9d5, var(--beige) 60%, #dcc9a5);
+}
+
+main {
+    max-width: 580px;
+    margin: auto;
+    padding: 32px 16px;
+}
+
+h1 {
+    margin: 0;
+    text-align: center;
+    font: 800 4.5rem/1.1 Fraunces, Georgia, serif;
+    color: var(--purple);
+    text-shadow: 0 1px 0 var(--gold), 0 2px 0 var(--gold), 0 3px 0 var(--gold), 0 10px 18px rgb(53 22 92 / .3);
+}
+
+h1+p {
+    margin: 10px 0 28px;
+    text-align: center;
+    font: italic 500 1.2rem/1.4 Fraunces, Georgia, serif;
+}
+
+h1+p::after {
+    content: "";
+    display: block;
+    width: 90px;
+    height: 4px;
+    margin: 14px auto 0;
+    border-radius: 4px;
+    background: linear-gradient(90deg, var(--purple), var(--gold), var(--purple));
+}
+
+section {
+    background: linear-gradient(145deg, #fbf3e2, var(--card));
+    border: 1px solid var(--field);
+    border-radius: 20px;
+    padding: 22px;
+    margin-bottom: 28px;
+    box-shadow: 0 7px 0 var(--edge), 0 18px 30px rgb(70 40 20 / .22);
+}
+
+h2 {
+    margin: 0 0 14px;
+    font: 800 1.5rem Fraunces, Georgia, serif;
+    color: var(--purple);
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.row {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.row>input,
+.row>select {
+    flex: 1;
+    min-width: 140px;
+}
+
+input,
+select,
+button {
+    font: inherit;
+    padding: 12px 16px;
+    border-radius: 12px;
+}
+
+input,
+select {
+    background: var(--field);
+    color: var(--ink);
+    border: 1px solid var(--edge);
+    box-shadow: inset 0 3px 6px rgb(70 40 20 / .14);
+}
+
+button {
+    border: 0;
+    cursor: pointer;
+    color: var(--field);
+    font-weight: 700;
+    background: linear-gradient(#7540b5, var(--purple));
+    box-shadow: 0 5px 0 var(--deep), 0 8px 14px rgb(53 22 92 / .3);
+    margin-bottom: 5px;
+    transition: transform .1s, box-shadow .1s;
+}
+
+button:hover {
+    filter: brightness(1.1);
+}
+
+button:active {
+    transform: translateY(4px);
+    box-shadow: 0 1px 0 var(--deep);
+}
+
+:focus-visible {
+    outline: 3px solid var(--gold);
+    outline-offset: 2px;
+}
+
+ul {
+    list-style: none;
+    margin: 12px 0 0;
+    padding: 0;
+}
+
+ul:empty {
+    margin: 0;
+}
+
+li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 0;
+    overflow-wrap: anywhere;
+}
+
+li+li {
+    border-top: 1px dashed var(--edge);
+}
+
+fieldset {
+    border: 0;
+    margin: 0;
+    padding: 0;
+}
+
+legend {
+    margin-bottom: 8px;
+    font-weight: 500;
+}
+
+.chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.chips li,
+.chips label {
+    background: var(--field);
+    border: 1px solid var(--edge);
+    border-radius: 30px;
+    padding: 5px 14px;
+    box-shadow: 0 3px 0 var(--edge);
+}
+
+input[type=checkbox] {
+    accent-color: var(--purple);
+    box-shadow: none;
+}
+
+.link,
+.link:active {
+    background: none;
+    box-shadow: none;
+    color: var(--purple);
+    padding: 2px 6px;
+    margin: 0;
+    transform: none;
+}
+
+.link:hover {
+    text-decoration: underline;
+}
+
+.settle {
+    background: linear-gradient(145deg, var(--purple), var(--deep));
+    border-color: #7540b5;
+    color: var(--field);
+    box-shadow: 0 7px 0 #220c3f, 0 18px 30px rgb(53 22 92 / .35);
+}
+
+.settle h2 {
+    color: #f3c969;
+}
+
+.settle li+li {
+    border-color: #8a63b8;
+}
+
+#reset {
+    display: block;
+    margin: auto;
+}
+
+#error {
+    margin: 0;
+    color: #a3241c;
+}
+
+#error:empty {
+    display: none;
+}
+
+@media (prefers-reduced-motion:reduce) {
+    button {
+        transition: none;
+    }
+}
