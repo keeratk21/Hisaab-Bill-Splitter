@@ -6,7 +6,7 @@ Split expenses with friends and see who should pay whom.
 
 ## Preview
 
-![Hisaab Website](hisaab-screenshot.png)
+![Hisaab Website](hisaab-preview.png)
 
 ## Features
 - Add and remove friends and expenses
