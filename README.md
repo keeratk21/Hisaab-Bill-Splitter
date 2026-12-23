@@ -4,6 +4,10 @@ Split expenses with friends and see who should pay whom.
 
 [Try it live](https://keeratk21.github.io/Hisaab-Bill-Splitter/)
 
+## Preview
+
+![Hisaab Website](hisaab-screenshot.png)
+
 ## Features
 - Add and remove friends and expenses
 - Split each expense between selected friends
